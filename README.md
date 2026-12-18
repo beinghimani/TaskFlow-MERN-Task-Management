@@ -427,23 +427,25 @@ Deletes one task owned by the authenticated user.
 
 ## Screenshots
 
-Screenshots are not currently included in the repository. Add your own local screenshots before or after submission using the placeholders below.
-
 ### Login
 
-_Placeholder: add a screenshot of the login page here (for example, `docs/screenshots/login.png`)._
+![TaskFlow login page](screenshots/login.png)
 
 ### Register
 
-_Placeholder: add a screenshot of the registration page here (for example, `docs/screenshots/register.png`)._
+![TaskFlow registration page](screenshots/register.png)
 
 ### Dashboard
 
-_Placeholder: add a screenshot of the task dashboard with tasks and filters here (for example, `docs/screenshots/dashboard.png`)._
+![TaskFlow task dashboard](screenshots/dashboard.png)
 
-### Task Form
+### Create Task
 
-_Placeholder: add a screenshot of the create/edit task modal here (for example, `docs/screenshots/task-form.png`)._
+![TaskFlow create task modal](screenshots/create-task.png)
+
+### Task Status
+
+![TaskFlow task status view](screenshots/task-status.png)
 
 ## Known Limitations
 
