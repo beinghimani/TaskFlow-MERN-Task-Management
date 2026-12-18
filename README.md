@@ -463,4 +463,43 @@ Deletes one task owned by the authenticated user.
 
 ## AI-Assisted Development Disclosure
 
-This repository was developed with AI coding assistance from OpenCode using the model DeepSeek V4.1 Flash 1214 Free. AI assistance was used for implementation, debugging, test creation, code/documentation review, and README documentation. The project owner should review all AI-assisted changes and update this disclosure if other AI tools were used outside this development session.
+This project was developed with AI-assisted coding support during different stages of development. AI assistance was used for initial project setup, implementation, debugging, testing, and documentation. All generated changes were reviewed and the application was tested before submission. The project owner is responsible for understanding and explaining the final implementation.
+
+## Code0 Development Activities
+
+The following early-stage development activities were completed using the Frigga Code0 VS Code extension. Code0 assisted with these initial setup and foundational tasks only; it did not complete the entire application. Later implementation, debugging, testing, integration, and documentation work was done separately and is not attributed to Code0 in this section.
+
+### 1. Repository Inspection
+
+- **Task performed:** Inspected the existing project structure and identified incomplete frontend and backend files.
+- **How Code0 assisted:** Helped review the client/server layout and locate empty or incomplete files that needed work.
+- **What I independently checked or verified:** I reviewed the identified files against the repository structure and confirmed which frontend and backend files were incomplete.
+- **Outcome:** Established a clear view of the existing foundation and the incomplete files to address.
+
+### 2. Frontend Setup
+
+- **Task performed:** Created the initial TaskFlow welcome page and replaced the default Vite template styling.
+- **How Code0 assisted:** Helped draft the initial welcome page content and update the default Vite template styles for TaskFlow.
+- **What I independently checked or verified:** I reviewed the updated page and styles in the client source to confirm the TaskFlow content and styling replaced the default template presentation.
+- **Outcome:** An initial TaskFlow welcome page and custom styling were in place as the starting point for the frontend.
+
+### 3. Backend Configuration
+
+- **Task performed:** Updated the server package scripts and created the `.env.example` configuration template.
+- **How Code0 assisted:** Helped edit the server package scripts and create `.env.example` with placeholder environment variable entries.
+- **What I independently checked or verified:** I reviewed the updated scripts and confirmed the example environment file contained placeholders rather than real credentials.
+- **Outcome:** The backend had updated package scripts and a safe configuration template for local setup.
+
+### 4. Database Models
+
+- **Task performed:** Created the MongoDB User and Task models with schema validations.
+- **How Code0 assisted:** Helped define the initial Mongoose schemas for users and tasks, including required fields, field constraints, and validation rules.
+- **What I independently checked or verified:** I reviewed the model definitions to confirm the user and task fields, validations, and task-to-user reference matched the intended data structure.
+- **Outcome:** Initial User and Task models were in place for the application's data layer.
+
+### 5. Initial Authentication Implementation
+
+- **Task performed:** Worked on the registration and login controllers and authentication routes.
+- **How Code0 assisted:** Helped draft the initial registration and login controller logic and define the authentication route handlers.
+- **What I independently checked or verified:** I reviewed the controller and route files to confirm the registration and login handlers were defined and connected to the auth routes.
+- **Outcome:** Initial authentication controller and route structure was created as a foundation for later authentication work.
